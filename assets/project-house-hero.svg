@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="414" viewBox="0 0 1200 414" role="img" aria-labelledby="title">
+<title id="title">FastBot · @benclawbot</title>
+<defs><clipPath id="scene"><path d="M730 49H1200V414H730Z"/></clipPath></defs>
+<rect width="1200" height="414" fill="#20132c"/>
+<path d="M0 0H1200V8H0Z" fill="#9a58c7"/><path d="M68 68H1131 M68 388H1131" stroke="#dfa3ff" stroke-opacity=".45"/>
+<text x="70" y="50" fill="#dfa3ff" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1.8">PROJECT HOUSE / AI AGENTS &amp; CODING ENVIRONMENTS</text>
+<text x="1131" y="50" text-anchor="end" fill="#f5efff" font-family="monospace" font-size="15">@BENCLAWBOT</text>
+<g clip-path="url(#scene)"><path d="M742 65H1150 M742 365H1150 M740 65V365 M1090 65V365" fill="none" stroke="#dfa3ff" opacity=".27"/><path d="M755 216H810Q843 216 847 104H1076" fill="none" stroke="#9a58c7" stroke-width="4" opacity="0.65"/><circle cx="1094" cy="104" r="11" fill="#dfa3ff"/><path d="M755 216H810Q843 216 847 165H1076" fill="none" stroke="#dfa3ff" stroke-width="5" opacity="0.74"/><circle cx="1094" cy="165" r="11" fill="#dfa3ff"/><path d="M755 216H810Q843 216 847 226H1076" fill="none" stroke="#9a58c7" stroke-width="6" opacity="0.8300000000000001"/><circle cx="1094" cy="226" r="11" fill="#dfa3ff"/><path d="M755 216H810Q843 216 847 287H1076" fill="none" stroke="#dfa3ff" stroke-width="7" opacity="0.92"/><circle cx="1094" cy="287" r="11" fill="#dfa3ff"/><rect x="746" y="201" width="29" height="29" transform="rotate(45 760 215)" fill="#dfa3ff"/></g>
+<text fill="#f5efff" font-family="DejaVu Sans, Helvetica, sans-serif" font-weight="bold" font-size="97" letter-spacing="-3"><tspan x="68" y="210">FastBot</tspan></text>
+<text fill="#f5efff" fill-opacity=".92" font-family="DejaVu Sans, Helvetica, sans-serif" font-size="23" letter-spacing="-.25"><tspan x="70" y="323">Security-focused personal AI gateway for</tspan><tspan x="70" y="357">Android/Termux and Node.js servers.</tspan></text>
+</svg>
