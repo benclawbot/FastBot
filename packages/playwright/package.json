@@ -9,11 +9,11 @@
     "start": "node dist/worker.js"
   },
   "dependencies": {
-    "playwright": "^1.65.1"
+    "playwright": "^1.66.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2",
-    "tsx": "^4.19.0"
+    "tsx": "^4.23.16"
   }
 }
