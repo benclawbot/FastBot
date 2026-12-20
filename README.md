@@ -1,6 +1,6 @@
 # FastBot
 
-![FastBot · Project House](assets/project-house-hero.webp)
+![FastBot · Project House](assets/project-house-ai-cover.webp)
 
 
 Ultra-secure personal AI gateway. Runs on Android (Termux) or any Node.js server.
